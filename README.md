@@ -20,5 +20,6 @@ Castro 等第三方客户端抓不到。本仓库每天两次从小宇宙网页�
 | 基本无害 Mostly Harmless | https://nickilism.github.io/xyz-rss/feeds/jibenwuhai.xml |
 | 忽左忽右 | https://nickilism.github.io/xyz-rss/feeds/huzuohuyou.xml |
 | 罗永浩的十字路口 | https://nickilism.github.io/xyz-rss/feeds/luoyonghao.xml |
+| 真相壁炉 | https://nickilism.github.io/xyz-rss/feeds/zhenxiangbilu.xml |
 
 每个 feed 只含最新 15 集（网页版公开数据的上限）。官方源恢复后应切回官方源。

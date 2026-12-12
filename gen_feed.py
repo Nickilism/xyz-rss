@@ -34,6 +34,7 @@ SHOWS = {
     "jibenwuhai": "5eae66d1418a84a046472b4d",  # 基本无害 Mostly Harmless
     "huzuohuyou": "5e4ee557418a84a0466737b7",  # 忽左忽右
     "luoyonghao": "68981df29e7bcd326eb91d88",  # 罗永浩的十字路口
+    "zhenxiangbilu": "644b64c1306513184c9fce34",  # 真相壁炉
 }
 
 ROOT = Path(__file__).resolve().parent
